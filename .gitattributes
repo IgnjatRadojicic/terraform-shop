@@ -1,0 +1,2 @@
+# Same line endings everywhere, so the hash of the worker does not change between Windows and Linux
+* text=auto eol=lf
